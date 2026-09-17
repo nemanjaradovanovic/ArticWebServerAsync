@@ -3,8 +3,6 @@ using System.Threading;
 
 namespace ArtworkSearchServerAsync.Logging
 {
-    // Thread-safe logger: svi taskovi i niti pisu u konzolu preko istog lock-a,
-    // pa se poruke ne mesaju unutar jedne linije.
     public class Logger
     {
         private readonly object locker = new object();
